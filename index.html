@@ -4,173 +4,101 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dos Noches Fuera 🌙 Escapadas para dos con jacuzzi privado</title>
-<meta name="description" content="Escapadas para dos con jacuzzi privado en España. Una al día.">
+<meta name="description" content="Escapadas para dos con jacuzzi privado en España. Toca una foto y reserva la tuya.">
+<meta property="og:title" content="Dos Noches Fuera 🌙">
+<meta property="og:description" content="Escapadas para dos con jacuzzi privado en España.">
+<meta property="og:image" content="img/miluna.jpg">
 <style>
-*{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:linear-gradient(180deg,#0b1026 0%,#171233 45%,#241040 100%);color:#f5f1ff;min-height:100vh}
-.wrap{max-width:520px;margin:0 auto;padding:28px 16px 40px}
-header{text-align:center;padding:18px 8px 8px}
-.moon{font-size:44px;line-height:1}
-h1{margin:10px 0 6px;font-size:30px;letter-spacing:.2px}
-.sub{margin:0;color:#cfc6f5;font-size:16px;line-height:1.45}
-.handle{margin-top:10px;color:#9d8fe8;font-size:14px}
-h3.section{margin:26px 4px 12px;font-size:15px;text-transform:uppercase;letter-spacing:.12em;color:#b7a8ff}
-.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px;margin:0 0 14px;backdrop-filter:blur(6px)}
-.card.today{border-color:#ffd166;box-shadow:0 0 0 1px #ffd16633,0 10px 30px rgba(0,0,0,.35)}
-.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:#cfc6f5}
-.date{background:rgba(255,255,255,.12);padding:3px 9px;border-radius:999px;font-weight:600;color:#fff}
-.num{opacity:.85} .badge{background:#ffd166;color:#241040;padding:3px 9px;border-radius:999px;font-weight:700}
-h2{margin:10px 0 4px;font-size:20px;line-height:1.25}
-.meta{margin:2px 0;color:#d9d2fb;font-size:14px}
-.price{margin:12px 0 4px;font-size:22px;font-weight:800;color:#ffd166}
-.price span{font-size:13px;font-weight:500;color:#cfc6f5}
-.price.muted{font-size:15px;color:#cfc6f5;font-weight:600}
-.btn{display:block;text-align:center;margin-top:12px;background:#ffd166;color:#241040;text-decoration:none;font-weight:800;font-size:16px;padding:14px;border-radius:14px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#f7f3ff;min-height:100vh;
+background:radial-gradient(900px 500px at 50% -120px,#3b256e 0%,transparent 60%),linear-gradient(180deg,#0a0f24 0%,#150f31 55%,#1e0f3d 100%)}
+.wrap{max-width:520px;margin:0 auto;padding:34px 16px 44px}
+header{text-align:center;padding:6px 8px 4px}
+.moon{font-size:46px;line-height:1;filter:drop-shadow(0 0 18px #ffd16688)}
+h1{margin:12px 0 8px;font-size:32px;letter-spacing:.2px}
+.sub{margin:0;color:#d8cff8;font-size:16.5px;line-height:1.5}
+.sub b{color:#ffd166}
+.handle{margin:12px 0 0;color:#a794ec;font-size:13.5px;letter-spacing:.04em}
+h3.section{margin:30px 6px 14px;font-size:13px;text-transform:uppercase;letter-spacing:.16em;color:#b7a8ff}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:24px;overflow:hidden;margin:0 0 20px;
+box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.card.today{border-color:#ffd166;box-shadow:0 0 0 1px #ffd16655,0 18px 44px rgba(0,0,0,.5)}
+.photo{display:block;position:relative;text-decoration:none}
+.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.photo::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(180deg,transparent,rgba(8,6,24,.72))}
+.badge{position:absolute;z-index:2;top:14px;left:14px;background:#ffd166;color:#241040;font-weight:800;font-size:13px;
+padding:6px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.num{position:absolute;z-index:2;top:14px;right:14px;background:rgba(10,8,28,.62);color:#efe9ff;font-weight:700;font-size:12.5px;
+padding:6px 11px;border-radius:999px;backdrop-filter:blur(6px)}
+.rating{position:absolute;z-index:2;left:14px;bottom:14px;background:rgba(10,8,28,.62);color:#fff;font-weight:700;font-size:14px;
+padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.rating span{color:#ffd166}
+.body{padding:18px 18px 20px}
+h2{margin:0;font-size:23px;line-height:1.2}
+.meta{margin:7px 0 0;color:#d9d2fb;font-size:15px;line-height:1.45}
+.row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:16px}
+.price{font-size:26px;font-weight:800;color:#ffd166;line-height:1}
+.price small{display:block;margin-top:5px;font-size:12.5px;font-weight:500;color:#cfc6f5}
+.btn{display:block;text-align:center;margin-top:16px;background:linear-gradient(180deg,#ffe08a,#ffc94d);color:#241040;
+text-decoration:none;font-weight:800;font-size:16.5px;padding:15px;border-radius:16px;box-shadow:0 10px 24px rgba(255,201,77,.25)}
 .btn:active{transform:scale(.99)}
-footer{text-align:center;color:#9d8fe8;font-size:12px;line-height:1.6;margin-top:28px;padding:0 10px}
+footer{text-align:center;color:#9d8fe8;font-size:12px;line-height:1.65;margin-top:30px;padding:0 12px}
 </style>
 </head>
 <body><main class="wrap">
-<header><div class="moon">🌙</div><h1>Dos Noches Fuera</h1>
-<p class="sub">Escapadas para dos con jacuzzi privado en España 👇<br>Reserva la tuya</p>
-<p class="handle">@dosnochesfuera · una escapada al día</p></header>
-<h3 class="section">Hoy y próximas escapadas</h3>
-<article data-date="2026-12-23" class="card today">
-  <div class="top"><span class="date">Hoy · 23 dic</span><span class="num">Escapada #4</span><span class="badge">Vídeo de hoy</span></div>
-  <h2>Miluna</h2>
-  <p class="meta">📍 Hormigos, Toledo · A 1 h 15 de Madrid</p>
-  <p class="meta">⭐ 9,8/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈740 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/UE9gswK" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
+<header>
+  <div class="moon">🌙</div>
+  <h1>Dos Noches Fuera</h1>
+  <p class="sub">Escapadas para dos con <b>jacuzzi privado</b> en España.<br>Toca la que te guste y reserva la tuya 👇</p>
+  <p class="handle">@dosnochesfuera</p>
+</header>
+
+<h3 class="section">La escapada de hoy</h3>
+
+<article class="card today">
+  <a class="photo" href="https://expedia.com/affiliate/UE9gswK" target="_blank" rel="noopener sponsored">
+    <img src="img/miluna.jpg" style="object-position:50% 78%" alt="Miluna: dormir en una burbuja bajo las estrellas en Hormigos, Toledo" width="800" height="800">
+    <span class="badge">🌙 La de hoy</span>
+    <span class="num">Escapada #4</span>
+    <span class="rating"><span>★</span> 9,8/10</span>
+  </a>
+  <div class="body">
+    <h2>Miluna</h2>
+    <p class="meta">📍 Hormigos, Toledo · A 1 h 15 de Madrid<br>🛁 Burbuja con jacuzzi privado</p>
+    <div class="row"><div class="price">≈740 €<small>2 noches para dos · 15–17 ene</small></div></div>
+    <a class="btn" href="https://expedia.com/affiliate/UE9gswK" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
+  </div>
 </article>
-<article data-date="2026-12-24" class="card">
-  <div class="top"><span class="date">24 dic</span><span class="num">Escapada #5</span></div>
-  <h2>Hotel Regina</h2>
-  <p class="meta">📍 Madrid · A 2 min de la Puerta del Sol</p>
-  <p class="meta">⭐ 9,8/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈1.245 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/MSnmQBb" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2026-12-25" class="card">
-  <div class="top"><span class="date">25 dic</span><span class="num">Escapada #6</span></div>
-  <h2>ABaC Hotel Boutique</h2>
-  <p class="meta">📍 Barcelona · A 15 min del centro</p>
-  <p class="meta">⭐ 9,4/10 en Expedia · jacuzzi privado</p>
-  <div class="price muted">Precio y fechas en el enlace</div>
-  <a class="btn" href="https://expedia.com/affiliate/dXCqvK3" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2026-12-26" class="card">
-  <div class="top"><span class="date">26 dic</span><span class="num">Escapada #7</span></div>
-  <h2>Hotel Moon &amp; SPA</h2>
-  <p class="meta">📍 Roquetas de Mar · A 30 min de Almería</p>
-  <p class="meta">⭐ 9,4/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈513 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/jInlzDv" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2026-12-27" class="card">
-  <div class="top"><span class="date">27 dic</span><span class="num">Escapada #8</span></div>
-  <h2>Cas Comte Suites &amp; Spa</h2>
-  <p class="meta">📍 Lloseta, Mallorca · A 25 min de Palma</p>
-  <p class="meta">⭐ 9,2/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈374 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/bo68Uy1" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2026-12-28" class="card">
-  <div class="top"><span class="date">28 dic</span><span class="num">Escapada #9</span></div>
-  <h2>Hotel Rural Gaintza</h2>
-  <p class="meta">📍 Getaria · A 30 min de San Sebastián</p>
-  <p class="meta">⭐ 9,4/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈541 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/nVkVZmF" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2026-12-29" class="card">
-  <div class="top"><span class="date">29 dic</span><span class="num">Escapada #10</span></div>
-  <h2>Hotel Ábaco</h2>
-  <p class="meta">📍 Altea · A 45 min de Alicante</p>
-  <p class="meta">⭐ 9,8/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈457 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/cGvw3NY" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2026-12-30" class="card">
-  <div class="top"><span class="date">30 dic</span><span class="num">Escapada #11</span></div>
-  <h2>Akla Hotel</h2>
-  <p class="meta">📍 Badajoz · En pleno centro de Badajoz</p>
-  <p class="meta">⭐ 9,4/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈330 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/4mivVfR" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2026-12-31" class="card">
-  <div class="top"><span class="date">31 dic</span><span class="num">Escapada #12</span></div>
-  <h2>Dorma Gaudea</h2>
-  <p class="meta">📍 Santa Pola · A 20 min de Alicante</p>
-  <p class="meta">⭐ 9,6/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈471 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/99ERv09" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2027-01-01" class="card">
-  <div class="top"><span class="date">1 ene</span><span class="num">Escapada #13</span></div>
-  <h2>Mirador Apartment</h2>
-  <p class="meta">📍 Noia, Galicia · A 35 min de Santiago</p>
-  <p class="meta">⭐ 10/10 en Expedia · jacuzzi privado</p>
-  <div class="price muted">Precio y fechas en el enlace</div>
-  <a class="btn" href="https://expedia.com/affiliate/N7Rnbwm" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2027-01-02" class="card">
-  <div class="top"><span class="date">2 ene</span><span class="num">Escapada #14</span></div>
-  <h2>Suite en la naturaleza</h2>
-  <p class="meta">📍 Grazalema · A 1 h de Ronda</p>
-  <p class="meta">⭐ 9,2/10 en Expedia · jacuzzi privado</p>
-  <div class="price muted">Precio y fechas en el enlace</div>
-  <a class="btn" href="https://expedia.com/affiliate/c4LTnSL" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2027-01-03" class="card">
-  <div class="top"><span class="date">3 ene</span><span class="num">Escapada #15</span></div>
-  <h2>Akla La Casa del Puente</h2>
-  <p class="meta">📍 Soba, Cantabria · A 1 h de Bilbao</p>
-  <p class="meta">⭐ 9,6/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈379 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/oToFePg" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
-<article data-date="2027-01-04" class="card">
-  <div class="top"><span class="date">4 ene</span><span class="num">Escapada #16</span></div>
-  <h2>Catalonia Gran Vía</h2>
-  <p class="meta">📍 Madrid · En plena Gran Vía</p>
-  <p class="meta">⭐ 9,0/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈800 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/bhYwWzQ" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
-</article>
+
 <h3 class="section">Escapadas anteriores</h3>
-<article data-date="2026-12-22" class="card">
-  <div class="top"><span class="date">22 dic</span><span class="num">Escapada #3</span></div>
-  <h2>Puracepa Urban Suites</h2>
-  <p class="meta">📍 Haro, La Rioja · A 45 min de Logroño</p>
-  <p class="meta">⭐ 10/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈564 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/jAOQfzq" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
+
+<article class="card">
+  <a class="photo" href="https://expedia.com/affiliate/jAOQfzq" target="_blank" rel="noopener sponsored">
+    <img src="img/haro.jpg" alt="Puracepa Urban Suites: suite de piedra con bañera en Haro, La Rioja" width="800" height="800" loading="lazy">
+    <span class="num">Escapada #3</span>
+    <span class="rating"><span>★</span> 10/10</span>
+  </a>
+  <div class="body">
+    <h2>Puracepa Urban Suites</h2>
+    <p class="meta">📍 Haro, La Rioja · A 45 min de Logroño<br>🛁 Jacuzzi privado</p>
+    <div class="row"><div class="price">≈564 €<small>2 noches para dos · 15–17 ene</small></div></div>
+    <a class="btn" href="https://expedia.com/affiliate/jAOQfzq" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
+  </div>
 </article>
-<article data-date="2026-12-20" class="card">
-  <div class="top"><span class="date">20 dic</span><span class="num">Escapada #1</span></div>
-  <h2>YOU &amp; CO. J. Botánico</h2>
-  <p class="meta">📍 Valencia · En pleno centro de Valencia</p>
-  <p class="meta">⭐ 9,2/10 en Expedia · jacuzzi privado</p>
-  <div class="price">≈280 € <span>/ 2 noches · 15–17 ene</span></div>
-  <a class="btn" href="https://expedia.com/affiliate/ohJntiK" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
+
+<article class="card">
+  <a class="photo" href="https://expedia.com/affiliate/ohJntiK" target="_blank" rel="noopener sponsored">
+    <img src="img/valencia.jpg" alt="YOU &amp; CO. J. Botánico: habitación con jacuzzi en Valencia" width="800" height="800" loading="lazy">
+    <span class="num">Escapada #1</span>
+    <span class="rating"><span>★</span> 9,2/10</span>
+  </a>
+  <div class="body">
+    <h2>YOU &amp; CO. J. Botánico</h2>
+    <p class="meta">📍 Valencia · En pleno centro<br>🛁 Jacuzzi privado</p>
+    <div class="row"><div class="price">≈280 €<small>2 noches para dos · 15–17 ene</small></div></div>
+    <a class="btn" href="https://expedia.com/affiliate/ohJntiK" target="_blank" rel="noopener sponsored">Ver disponibilidad →</a>
+  </div>
 </article>
-<footer>Precios aproximados para 2 personas, 2 noches del 15 al 17 de enero de 2027, comprobados el 23-dic-2026; pueden cambiar según disponibilidad y fechas.<br>#publicidad</footer>
-</main><script>
-// Reordena solo: hoy y próximas primero, anteriores después; resalta la de hoy.
-(function(){var today=new Date();today.setHours(0,0,0,0);
-var cards=[].slice.call(document.querySelectorAll('.card[data-date]'));
-if(!cards.length)return;
-var prox=cards.filter(function(c){return new Date(c.dataset.date+'T00:00:00')>=today;}).sort(function(a,b){return a.dataset.date<b.dataset.date?-1:1;});
-var ant=cards.filter(function(c){return new Date(c.dataset.date+'T00:00:00')<today;}).sort(function(a,b){return a.dataset.date>b.dataset.date?-1:1;});
-cards.forEach(function(c){c.classList.remove('today');var b=c.querySelector('.badge');if(b)b.remove();});
-prox.forEach(function(c,i){var d=new Date(c.dataset.date+'T00:00:00');var lbl=c.querySelector('.date');
- if(d.getTime()===today.getTime()){c.classList.add('today');lbl.textContent='Hoy · '+lbl.textContent.replace(/^Hoy · /,'');
-  var badge=document.createElement('span');badge.className='badge';badge.textContent='Vídeo de hoy';c.querySelector('.top').appendChild(badge);}});
-var sections=document.querySelectorAll('h3.section');
-prox.forEach(function(c){sections[1].before(c);});
-ant.forEach(function(c){document.querySelector('footer').before(c);});
-if(!ant.length)sections[1].style.display='none';
-})();
-</script>
-</body></html>
+
+<footer>Precios aproximados para 2 personas, 2 noches del 15 al 17 de enero de 2027, comprobados el 23-dic-2026; pueden cambiar según disponibilidad y fechas. Notas de Expedia.<br>#publicidad</footer>
+</main></body></html>
